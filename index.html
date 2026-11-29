@@ -196,12 +196,11 @@
                 Linkest Foundation
             </a>
             <nav>
-                <!-- Updated routing paths -->
-                <a href="/contribution" data-i18n="nav_contribution">Contribution</a>
-                <a href="/security" data-i18n="nav_security">Security</a>
-                <a href="/projects" data-i18n="nav_projects">Projects</a>
-                <a href="/sponsor" data-i18n="nav_sponsor">Sponsor</a>
-                <a href="/about" data-i18n="nav_about">About</a>
+                <a href="#" data-doc="Contribution" data-i18n="nav_contribution">Contribution</a>
+                <a href="#" data-doc="Security" data-i18n="nav_security">Security</a>
+                <a href="#" data-doc="Projects" data-i18n="nav_projects">Projects</a>
+                <a href="#" data-doc="Sponsor" data-i18n="nav_sponsor">Sponsor</a>
+                <a href="#" data-doc="About" data-i18n="nav_about">About</a>
                 <a href="https://github.com/Linkest-FDT" target="_blank" rel="noopener">GitHub ↗</a>
                 
                 <div class="lang-switcher">
@@ -244,9 +243,8 @@
                 </div>
                 <div class="footer-links">
                     <a href="https://status.linkest.org" target="_blank" rel="noopener" data-i18n="footer_status">Status</a>
-                    <a href="/security" data-i18n="footer_policy">Policy</a>
-                    <!-- Updated routing path -->
-                    <a href="/contact" data-i18n="footer_contact">Contact Us</a>
+                    <a href="#" data-doc="Security" data-i18n="footer_policy">Policy</a>
+                    <a href="#" data-doc="Contact" data-i18n="footer_contact">Contact Us</a>
                 </div>
             </div>
             <div class="footer-notice" id="machine-notice">
@@ -370,6 +368,35 @@
 
         let typewriterTimeout;
 
+        // Docs base URL. English has no locale prefix; other locales use /<lang>/<Page>.
+        const DOCS_BASE = "https://docs.linkest.org";
+        const DOCS_LOCALE = {
+            'en-US': '',
+            'zh-CN': 'zh-CN',
+            'zh-TW': 'zh-TW',
+            'ja-JP': 'ja-JP',
+            'ru-RU': 'ru-RU',
+            'de-DE': 'de-DE',
+            'fr-FR': 'fr-FR',
+            'es-ES': 'es-ES',
+            'pt-BR': 'pt-BR',
+            'it-IT': 'it-IT',
+            'ko-KR': 'ko-KR',
+            'pl-PL': 'pl-PL',
+            'ar-SA': 'ar-SA'
+        };
+
+        function docsUrl(langCode, page) {
+            const seg = DOCS_LOCALE[langCode] || '';
+            return seg ? `${DOCS_BASE}/${seg}/${page}` : `${DOCS_BASE}/${page}`;
+        }
+
+        function updateDocLinks(langCode) {
+            document.querySelectorAll('[data-doc]').forEach(el => {
+                el.href = docsUrl(langCode, el.getAttribute('data-doc'));
+            });
+        }
+
         function updateURL(langCode) {
             const url = new URL(window.location);
             if (langCode === 'en-US') {
@@ -417,6 +444,7 @@
             clearTimeout(typewriterTimeout);
             runTypewriter(dict.typewriter_text);
 
+            updateDocLinks(langCode);
             if (updateUrl) updateURL(langCode);
             renderMenu(langCode);
             
