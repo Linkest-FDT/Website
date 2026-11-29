@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Linkest Foundation | Link this galaxy</title>
+    <title>Linkest Foundation™ | Link this galaxy</title>
     <meta name="description" content="Linkest Foundation is a decentralized non-profit collaborative foundation for open-source security and modern web infrastructure.">
     
     <!-- SEO and Social Meta -->
-    <meta property="og:title" content="Linkest Foundation">
+    <meta property="og:title" content="Linkest Foundation™">
     <meta property="og:description" content="Link this galaxy, with your content.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://linkest.org/">
@@ -68,6 +68,18 @@
         }
 
         .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; letter-spacing: -0.5px; color: #fff; }
+        .logo-text { white-space: nowrap; }
+
+        /* Trademark symbol (TM) rendered as a raised superscript, kept inline with the word */
+        .tm {
+            font-size: 0.62em;
+            font-weight: 700;
+            position: relative;
+            top: -0.55em;
+            margin-left: 2px;
+            color: var(--text-secondary);
+            white-space: nowrap;
+        }
         
         .logo-mark {
             width: 28px; height: 28px;
@@ -193,7 +205,7 @@
                 <span class="logo-mark">
                     <img src="logo.svg" alt="Linkest Foundation Logo" />
                 </span>
-                Linkest Foundation
+                <span class="logo-text">Linkest Foundation<span class="tm">™</span></span>
             </a>
             <nav>
                 <a href="#" data-doc="Contribution" data-i18n="nav_contribution">Contribution</a>
@@ -239,7 +251,7 @@
         <div class="footer-container">
             <div class="footer-top">
                 <div class="footer-copyright">
-                    <p>&copy; <span id="year"></span> Linkest Foundation and its affiliated organizations. All rights reserved.</p>
+                    <p>&copy; <span id="year"></span> Linkest Foundation<span class="tm">™</span> and its affiliated organizations. All rights reserved.</p>
                 </div>
                 <div class="footer-links">
                     <a href="https://status.linkest.org" target="_blank" rel="noopener" data-i18n="footer_status">Status</a>
