@@ -118,6 +118,14 @@
         }
         .hero-subtitle span { color: var(--brand-300); font-weight: 600; }
 
+        .coord {
+            margin: 0 auto 2rem; font-family: var(--font-mono); font-size: clamp(.85rem, 1.8vw, 1rem);
+            color: var(--text-muted); position: relative; z-index: 1;
+            text-align: center;
+        }
+        .coord .coord-label { color: var(--brand-400); }
+        .coord .coord-path { color: var(--brand-300); word-break: break-all; }
+
         .btn {
             padding: 12px 28px; border-radius: 12px; font-weight: 600; font-size: 15px;
             cursor: pointer; transition: all 0.2s ease; border: 1px solid transparent;
@@ -163,11 +171,11 @@
                 Linkest Foundation
             </a>
             <nav>
-                <a href="/contribution" data-i18n="nav_contribution">Contribution</a>
-                <a href="/security" data-i18n="nav_security">Security</a>
-                <a href="/projects" data-i18n="nav_projects">Projects</a>
-                <a href="/sponsor" data-i18n="nav_sponsor">Sponsor</a>
-                <a href="/about" data-i18n="nav_about">About</a>
+                <a href="#" data-doc="Contribution" data-i18n="nav_contribution">Contribution</a>
+                <a href="#" data-doc="Security" data-i18n="nav_security">Security</a>
+                <a href="#" data-doc="Projects" data-i18n="nav_projects">Projects</a>
+                <a href="#" data-doc="Sponsor" data-i18n="nav_sponsor">Sponsor</a>
+                <a href="#" data-doc="About" data-i18n="nav_about">About</a>
                 <a href="https://github.com/Linkest-FDT" target="_blank" rel="noopener">GitHub ↗</a>
                 
                 <div class="lang-switcher">
@@ -191,7 +199,8 @@
 
         <h1 class="hero-title">404</h1>
         <p class="hero-subtitle" data-i18n="404_desc">The page you are looking for has drifted into the void.</p>
-        
+        <p class="coord"><span class="coord-label" data-i18n="404_coord">Lost coordinates:</span> <span class="coord-path" id="coord-path">/</span></p>
+
         <div class="action-buttons">
             <a href="/" class="btn btn-primary" data-i18n="404_btn">Return to Home</a>
         </div>
@@ -205,8 +214,8 @@
                 </div>
                 <div class="footer-links">
                     <a href="https://status.linkest.org" target="_blank" rel="noopener" data-i18n="footer_status">Status</a>
-                    <a href="/security" data-i18n="footer_policy">Policy</a>
-                    <a href="/contact" data-i18n="footer_contact">Contact Us</a>
+                    <a href="#" data-doc="Privacy" data-i18n="footer_policy">Privacy Policy</a>
+                    <a href="#" data-doc="Contact" data-i18n="footer_contact">Contact Us</a>
                 </div>
             </div>
             <div class="footer-notice" id="machine-notice">
@@ -235,96 +244,138 @@
         const i18n = {
             'en-US': {
                 nav_contribution: "Contribution", nav_security: "Security", nav_projects: "Projects", nav_sponsor: "Sponsor", nav_about: "About",
-                footer_status: "Status", footer_policy: "Policy", footer_contact: "Contact Us",
+                footer_status: "Status", footer_policy: "Privacy Policy", footer_contact: "Contact Us",
                 machine_trans_notice: "", 
                 "404_desc": "The page you are looking for has drifted into the void.", 
-                "404_btn": "Return to Home"
+                "404_btn": "Return to Home",
+                "404_coord": "Lost coordinates:"
             },
             'zh-CN': {
                 nav_contribution: "贡献", nav_security: "安全", nav_projects: "项目", nav_sponsor: "赞助", nav_about: "关于",
-                footer_status: "状态", footer_policy: "政策", footer_contact: "联系我们",
+                footer_status: "状态", footer_policy: "隐私政策", footer_contact: "联系我们",
                 machine_trans_notice: "", 
                 "404_desc": "您访问的页面已经迷失在虚空之中。", 
-                "404_btn": "返回首页"
+                "404_btn": "返回首页",
+                "404_coord": "当前迷失坐标："
             },
             'zh-TW': { 
                 nav_contribution: "貢獻", nav_security: "安全", nav_projects: "專案", nav_sponsor: "贊助", nav_about: "關於",
-                footer_status: "狀態", footer_policy: "政策", footer_contact: "聯繫我們",
+                footer_status: "狀態", footer_policy: "隱私政策", footer_contact: "聯繫我們",
                 machine_trans_notice: "", 
                 "404_desc": "您訪問的頁面已經迷失在虛空之中。", 
-                "404_btn": "返回首頁"
+                "404_btn": "返回首頁",
+                "404_coord": "迷失的座標："
             },
             'ja-JP': { 
                 nav_contribution: "コントリビューション", nav_security: "セキュリティ", nav_projects: "プロジェクト", nav_sponsor: "スポンサー", nav_about: "概要",
-                footer_status: "ステータス", footer_policy: "ポリシー", footer_contact: "お問い合わせ",
+                footer_status: "ステータス", footer_policy: "プライバシーポリシー", footer_contact: "お問い合わせ",
                 machine_trans_notice: "* 一部の言語は機械翻訳によって提供されています。コミュニティによる修正を歓迎します。",
                 "404_desc": "お探しのページは虚空に消え去りました。", 
-                "404_btn": "ホームに戻る"
+                "404_btn": "ホームに戻る",
+                "404_coord": "迷子の座標："
             },
             'ru-RU': { 
                 nav_contribution: "Вклад", nav_security: "Безопасность", nav_projects: "Проекты", nav_sponsor: "Спонсор", nav_about: "О нас",
-                footer_status: "Статус", footer_policy: "Политика", footer_contact: "Связаться с нами",
+                footer_status: "Статус", footer_policy: "Политика конфиденциальности", footer_contact: "Связаться с нами",
                 machine_trans_notice: "* Некоторые языки предоставлены машинным переводом. Мы приветствуем исправления от сообщества.",
                 "404_desc": "Страница, которую вы ищете, исчезла в пустоте.", 
-                "404_btn": "Вернуться на главную"
+                "404_btn": "Вернуться на главную",
+                "404_coord": "Потерянные координаты:"
             },
             'de-DE': { 
                 nav_contribution: "Beitragen", nav_security: "Sicherheit", nav_projects: "Projekte", nav_sponsor: "Sponsor", nav_about: "Über uns",
-                footer_status: "Status", footer_policy: "Richtlinie", footer_contact: "Kontakt",
+                footer_status: "Status", footer_policy: "Datenschutz", footer_contact: "Kontakt",
                 machine_trans_notice: "* Einige Sprachen werden maschinell übersetzt. Korrekturen aus der Community sind willkommen.",
                 "404_desc": "Die gesuchte Seite ist in der Leere verschwunden.", 
-                "404_btn": "Zurück zur Startseite"
+                "404_btn": "Zurück zur Startseite",
+                "404_coord": "Verlorene Koordinaten:"
             },
             'fr-FR': { 
                 nav_contribution: "Contribution", nav_security: "Sécurité", nav_projects: "Projets", nav_sponsor: "Sponsor", nav_about: "À propos",
-                footer_status: "Statut", footer_policy: "Politique", footer_contact: "Contact",
+                footer_status: "Statut", footer_policy: "Politique de confidentialité", footer_contact: "Contact",
                 machine_trans_notice: "* Certaines langues sont traduites automatiquement. Les corrections de la communauté sont les bienvenues.",
                 "404_desc": "La page que vous recherchez a dérivé dans le vide.", 
-                "404_btn": "Retour à l'accueil"
+                "404_btn": "Retour à l'accueil",
+                "404_coord": "Coordonnées perdues :"
             },
             'es-ES': { 
                 nav_contribution: "Contribución", nav_security: "Seguridad", nav_projects: "Proyectos", nav_sponsor: "Patrocinador", nav_about: "Acerca de",
-                footer_status: "Estado", footer_policy: "Política", footer_contact: "Contacto",
+                footer_status: "Estado", footer_policy: "Política de privacidad", footer_contact: "Contacto",
                 machine_trans_notice: "* Algunos idiomas están traducidos automáticamente. Se agradecen las correcciones de la comunidad.",
                 "404_desc": "La página que buscas se ha desviado hacia el vacío.", 
-                "404_btn": "Volver al inicio"
+                "404_btn": "Volver al inicio",
+                "404_coord": "Coordenadas perdidas:"
             },
             'pt-BR': { 
                 nav_contribution: "Contribuição", nav_security: "Segurança", nav_projects: "Projetos", nav_sponsor: "Patrocinador", nav_about: "Sobre",
-                footer_status: "Status", footer_policy: "Política", footer_contact: "Contato",
+                footer_status: "Status", footer_policy: "Política de Privacidade", footer_contact: "Contato",
                 machine_trans_notice: "* Alguns idiomas são traduzidos automaticamente. Correções da comunidade são bem-vindas.",
                 "404_desc": "A página que você procura desapareceu no vazio.", 
-                "404_btn": "Voltar ao início"
+                "404_btn": "Voltar ao início",
+                "404_coord": "Coordenadas perdidas:"
             },
             'it-IT': { 
                 nav_contribution: "Contributo", nav_security: "Sicurezza", nav_projects: "Progetti", nav_sponsor: "Sponsor", nav_about: "Chi siamo",
-                footer_status: "Stato", footer_policy: "Politica", footer_contact: "Contattaci",
+                footer_status: "Stato", footer_policy: "Informativa sulla privacy", footer_contact: "Contattaci",
                 machine_trans_notice: "* Alcune lingue sono tradotte automaticamente. Le correzioni della community sono benvenute.",
                 "404_desc": "La pagina che stai cercando è scomparsa nel vuoto.", 
-                "404_btn": "Torna alla home"
+                "404_btn": "Torna alla home",
+                "404_coord": "Coordinate perse:"
             },
             'ko-KR': { 
                 nav_contribution: "기여", nav_security: "보안", nav_projects: "프로젝트", nav_sponsor: "후원", nav_about: "소개",
-                footer_status: "상태", footer_policy: "정책", footer_contact: "문의하기",
+                footer_status: "상태", footer_policy: "개인정보 처리방침", footer_contact: "문의하기",
                 machine_trans_notice: "* 일부 언어는 기계 번역으로 제공됩니다. 커뮤니티의 수정을 환영합니다.",
                 "404_desc": "찾으시는 페이지가 공허 속으로 사라졌습니다.", 
-                "404_btn": "홈으로 돌아가기"
+                "404_btn": "홈으로 돌아가기",
+                "404_coord": "잃어버린 좌표:"
             },
             'pl-PL': { 
                 nav_contribution: "Wkład", nav_security: "Bezpieczeństwo", nav_projects: "Projekty", nav_sponsor: "Sponsor", nav_about: "O nas",
-                footer_status: "Status", footer_policy: "Polityka", footer_contact: "Kontakt",
+                footer_status: "Status", footer_policy: "Polityka prywatności", footer_contact: "Kontakt",
                 machine_trans_notice: "* Niektóre języki są tłumaczone maszynowo. Poprawki społeczności są mile widziane.",
                 "404_desc": "Strona, której szukasz, odpłynęła w próżnię.", 
-                "404_btn": "Powrót do domu"
+                "404_btn": "Powrót do domu",
+                "404_coord": "Zagubione współrzędne:"
             },
             'ar-SA': { 
                 nav_contribution: "مساهمة", nav_security: "الأمن", nav_projects: "المشاريع", nav_sponsor: "الراعي", nav_about: "حول",
-                footer_status: "الحالة", footer_policy: "سياسة", footer_contact: "اتصل بنا",
+                footer_status: "الحالة", footer_policy: "سياسة الخصوصية", footer_contact: "اتصل بنا",
                 machine_trans_notice: "* بعض اللغات مترجمة آلياً. نرحب بتصحيحات المجتمع.",
                 "404_desc": "الصفحة التي تبحث عنها انجرفت إلى الفراغ.", 
-                "404_btn": "العودة إلى الصفحة الرئيسية"
+                "404_btn": "العودة إلى الصفحة الرئيسية",
+                "404_coord": "الإحداثيات المفقودة:"
             }
         };
+
+        // Docs base URL. English has no locale prefix; other locales use /<lang>/<Page>.
+        const DOCS_BASE = "https://docs.linkest.org";
+        const DOCS_LOCALE = {
+            'en-US': '',
+            'zh-CN': 'zh-CN',
+            'zh-TW': 'zh-TW',
+            'ja-JP': 'ja-JP',
+            'ru-RU': 'ru-RU',
+            'de-DE': 'de-DE',
+            'fr-FR': 'fr-FR',
+            'es-ES': 'es-ES',
+            'pt-BR': 'pt-BR',
+            'it-IT': 'it-IT',
+            'ko-KR': 'ko-KR',
+            'pl-PL': 'pl-PL',
+            'ar-SA': 'ar-SA'
+        };
+
+        function docsUrl(langCode, page) {
+            const seg = DOCS_LOCALE[langCode] || '';
+            return seg ? `${DOCS_BASE}/${seg}/${page}` : `${DOCS_BASE}/${page}`;
+        }
+
+        function updateDocLinks(langCode) {
+            document.querySelectorAll('[data-doc]').forEach(el => {
+                el.href = docsUrl(langCode, el.getAttribute('data-doc'));
+            });
+        }
 
         function updateURL(langCode) {
             const url = new URL(window.location);
@@ -350,7 +401,9 @@
         });
 
         function setLanguage(langCode, updateUrl = true) {
-            document.cookie = `linkest_lang=${langCode}; path=/; max-age=31536000`;
+            // Share the language cookie across the whole linkest.org parent domain
+            // so the preference is picked up by sub-sites such as kernel.linkest.org.
+            document.cookie = `linkest_lang=${langCode}; path=/; domain=.linkest.org; max-age=31536000; SameSite=Lax`;
             
             const langConfig = languages.find(l => l.code === langCode) || languages[0];
             const dict = Object.assign({}, i18n['en-US'], i18n[langCode] || {});
@@ -370,6 +423,7 @@
                 machineNotice.style.display = 'none';
             }
 
+            updateDocLinks(langCode);
             if (updateUrl) updateURL(langCode);
             renderMenu(langCode);
             document.getElementById('lang-menu').classList.remove('show');
@@ -415,6 +469,8 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('year').textContent = new Date().getFullYear();
+            // Show the requested path as the "current coordinates" (e.g. /111)
+            document.getElementById('coord-path').textContent = window.location.pathname || '/';
             const initialLang = initLanguage();
             setLanguage(initialLang, false); 
         });
