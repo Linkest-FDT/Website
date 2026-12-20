@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Linkest Foundation™ | Link this galaxy</title>
     <meta name="description" content="Linkest Foundation is a decentralized non-profit collaborative foundation for open-source security and modern web infrastructure.">
-    
+
     <!-- SEO and Social Meta -->
     <meta property="og:title" content="Linkest Foundation™">
     <meta property="og:description" content="Link this galaxy, with your content.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://linkest.org/">
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -80,7 +80,7 @@
             color: var(--text-secondary);
             white-space: nowrap;
         }
-        
+
         .logo-mark {
             width: 28px; height: 28px;
             display: flex; align-items: center; justify-content: center;
@@ -101,7 +101,7 @@
             transition: all 0.2s ease; font-size: 13px;
         }
         .lang-btn:hover { background-color: rgba(59,130,246,.2); border-color: var(--brand-400); color: #fff; }
-        
+
         .dropdown-content {
             display: none; position: absolute; right: 0; top: 100%; margin-top: 8px;
             background-color: var(--bg-surface); border: 1px solid var(--border-color);
@@ -109,10 +109,10 @@
             max-height: 400px; overflow-y: auto;
         }
         .dropdown-content.show { display: block; }
-        
+
         .dropdown-content a { display: block; padding: 8px 16px; font-size: 13px; color: var(--text-primary); cursor: pointer;}
         .dropdown-content a:hover { background-color: rgba(255,255,255,0.05); color: var(--brand-400); }
-        
+
         .machine-ast { font-size: 10px; color: var(--text-muted); margin-left: 2px; vertical-align: super;}
 
         /* Main Hero Section */
@@ -147,8 +147,8 @@
             vertical-align: text-bottom; animation: blink 1s step-end infinite; margin-left: 4px; border-radius: 2px;
         }
 
-        .hero-subtitle { 
-            font-size: clamp(1rem, 2vw, 1.25rem); color: var(--text-secondary); 
+        .hero-subtitle {
+            font-size: clamp(1rem, 2vw, 1.25rem); color: var(--text-secondary);
             margin-bottom: 3rem; font-weight: 400; position: relative; z-index: 1;
         }
         .hero-subtitle span { color: var(--brand-300); font-weight: 600; }
@@ -170,7 +170,7 @@
         /* Footer */
         footer { border-top: 1px solid rgba(255,255,255,.05); padding: 32px 24px; font-size: 13px; color: var(--text-muted); margin-top: auto; }
         .footer-container { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
-        
+
         .footer-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
         .footer-links { display: flex; gap: 24px; }
         .footer-links a { color: var(--text-muted); font-weight: 500; }
@@ -183,10 +183,10 @@
         .footer-notice .ast { color: var(--brand-400); font-weight: bold;}
 
         @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
-        @keyframes float { 
-            0% { transform: translate(-50%, 0px) rotate(0deg); } 
-            50% { transform: translate(-50%, -20px) rotate(10deg); } 
-            100% { transform: translate(-50%, 0px) rotate(0deg); } 
+        @keyframes float {
+            0% { transform: translate(-50%, 0px) rotate(0deg); }
+            50% { transform: translate(-50%, -20px) rotate(10deg); }
+            100% { transform: translate(-50%, 0px) rotate(0deg); }
         }
 
         @media (max-width: 768px) {
@@ -203,7 +203,7 @@
         <div class="header-container">
             <a href="/" class="logo">
                 <span class="logo-mark">
-                    <img src="logo.svg" alt="Linkest Foundation Logo" />
+                    <img src="https://breadfish.linkest.org/Basic.svg" alt="Linkest Foundation Logo" />
                 </span>
                 <span class="logo-text">Linkest Foundation<span class="tm">™</span></span>
             </a>
@@ -214,7 +214,7 @@
                 <a href="#" data-doc="Sponsor" data-i18n="nav_sponsor">Sponsor</a>
                 <a href="#" data-doc="About" data-i18n="nav_about">About</a>
                 <a href="https://github.com/Linkest-FDT" target="_blank" rel="noopener">GitHub ↗</a>
-                
+
                 <div class="lang-switcher">
                     <button class="lang-btn" aria-label="Choose Language" id="lang-btn">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -232,7 +232,7 @@
     <!-- Main Hero Content -->
     <main>
         <div class="hero-shape-container">
-            <img src="logo.svg" alt="" />
+            <img src="https://breadfish.linkest.org/Basic.svg" alt="" />
         </div>
 
         <h1 class="hero-title">
@@ -320,87 +320,74 @@
                 machine_trans_notice: "* Некоторые языки предоставлены машинным переводом. Мы приветствуем исправления от сообщества.",
                 typewriter_text: "Свяжите эту галактику своим контентом."
             },
-            'de-DE': { 
-                nav_contribution: "Beitragen", nav_security: "Sicherheit", nav_projects: "Projekte", nav_sponsor: "Sponsor", nav_about: "Über uns", 
-                hero_subtitle: "Willkommen bei <span>Linkest Foundation</span>.", btn_join: "Beitreten", btn_github: "GitHub besuchen", 
-                footer_status: "Status", footer_policy: "Datenschutz", footer_contact: "Kontakt", 
-                machine_trans_notice: "* Einige Sprachen werden maschinell übersetzt. Korrekturen aus der Community sind willkommen.", 
-                typewriter_text: "Verbinde diese Galaxie mit deinem Inhalt." 
+            'de-DE': {
+                nav_contribution: "Beitragen", nav_security: "Sicherheit", nav_projects: "Projekte", nav_sponsor: "Sponsor", nav_about: "Über uns",
+                hero_subtitle: "Willkommen bei <span>Linkest Foundation</span>.", btn_join: "Beitreten", btn_github: "GitHub besuchen",
+                footer_status: "Status", footer_policy: "Datenschutz", footer_contact: "Kontakt",
+                machine_trans_notice: "* Einige Sprachen werden maschinell übersetzt. Korrekturen aus der Community sind willkommen.",
+                typewriter_text: "Verbinde diese Galaxie mit deinem Inhalt."
             },
-            'fr-FR': { 
-                nav_contribution: "Contribution", nav_security: "Sécurité", nav_projects: "Projets", nav_sponsor: "Sponsor", nav_about: "À propos", 
-                hero_subtitle: "Bienvenue à <span>Linkest Foundation</span>.", btn_join: "Rejoindre", btn_github: "Visiter GitHub", 
-                footer_status: "Statut", footer_policy: "Politique de confidentialité", footer_contact: "Contact", 
-                machine_trans_notice: "* Certaines langues sont traduites automatiquement. Les corrections de la communauté sont les bienvenues.", 
-                typewriter_text: "Connectez cette galaxie avec votre contenu." 
+            'fr-FR': {
+                nav_contribution: "Contribution", nav_security: "Sécurité", nav_projects: "Projets", nav_sponsor: "Sponsor", nav_about: "À propos",
+                hero_subtitle: "Bienvenue à <span>Linkest Foundation</span>.", btn_join: "Rejoindre", btn_github: "Visiter GitHub",
+                footer_status: "Statut", footer_policy: "Politique de confidentialité", footer_contact: "Contact",
+                machine_trans_notice: "* Certaines langues sont traduites automatiquement. Les corrections de la communauté sont les bienvenues.",
+                typewriter_text: "Connectez cette galaxie avec votre contenu."
             },
-            'es-ES': { 
-                nav_contribution: "Contribución", nav_security: "Seguridad", nav_projects: "Proyectos", nav_sponsor: "Patrocinador", nav_about: "Acerca de", 
-                hero_subtitle: "Bienvenido a <span>Linkest Foundation</span>.", btn_join: "Unirse", btn_github: "Visitar GitHub", 
-                footer_status: "Estado", footer_policy: "Política de privacidad", footer_contact: "Contacto", 
-                machine_trans_notice: "* Algunos idiomas están traducidos automáticamente. Se agradecen las correcciones de la comunidad.", 
-                typewriter_text: "Conecta esta galaxia con tu contenido." 
+            'es-ES': {
+                nav_contribution: "Contribución", nav_security: "Seguridad", nav_projects: "Proyectos", nav_sponsor: "Patrocinador", nav_about: "Acerca de",
+                hero_subtitle: "Bienvenido a <span>Linkest Foundation</span>.", btn_join: "Unirse", btn_github: "Visitar GitHub",
+                footer_status: "Estado", footer_policy: "Política de privacidad", footer_contact: "Contacto",
+                machine_trans_notice: "* Algunos idiomas están traducidos automáticamente. Se agradecen las correcciones de la comunidad.",
+                typewriter_text: "Conecta esta galaxia con tu contenido."
             },
-            'pt-BR': { 
-                nav_contribution: "Contribuição", nav_security: "Segurança", nav_projects: "Projetos", nav_sponsor: "Patrocinador", nav_about: "Sobre", 
-                hero_subtitle: "Bem-vindo à <span>Linkest Foundation</span>.", btn_join: "Juntar-se", btn_github: "Visitar GitHub", 
-                footer_status: "Status", footer_policy: "Política de Privacidade", footer_contact: "Contato", 
-                machine_trans_notice: "* Alguns idiomas são traduzidos automaticamente. Correções da comunidade são bem-vindas.", 
-                typewriter_text: "Conecte esta galáxia com o seu conteúdo." 
+            'pt-BR': {
+                nav_contribution: "Contribuição", nav_security: "Segurança", nav_projects: "Projetos", nav_sponsor: "Patrocinador", nav_about: "Sobre",
+                hero_subtitle: "Bem-vindo à <span>Linkest Foundation</span>.", btn_join: "Juntar-se", btn_github: "Visitar GitHub",
+                footer_status: "Status", footer_policy: "Política de Privacidade", footer_contact: "Contato",
+                machine_trans_notice: "* Alguns idiomas são traduzidos automaticamente. Correções da comunidade são bem-vindas.",
+                typewriter_text: "Conecte esta galáxia com o seu conteúdo."
             },
-            'it-IT': { 
-                nav_contribution: "Contributo", nav_security: "Sicurezza", nav_projects: "Progetti", nav_sponsor: "Sponsor", nav_about: "Chi siamo", 
-                hero_subtitle: "Benvenuto in <span>Linkest Foundation</span>.", btn_join: "Unisciti", btn_github: "Visita GitHub", 
-                footer_status: "Stato", footer_policy: "Informativa sulla privacy", footer_contact: "Contattaci", 
-                machine_trans_notice: "* Alcune lingue sono tradotte automaticamente. Le correzioni della community sono benvenute.", 
-                typewriter_text: "Collega questa galassia con i tuoi contenuti." 
+            'it-IT': {
+                nav_contribution: "Contributo", nav_security: "Sicurezza", nav_projects: "Progetti", nav_sponsor: "Sponsor", nav_about: "Chi siamo",
+                hero_subtitle: "Benvenuto in <span>Linkest Foundation</span>.", btn_join: "Unisciti", btn_github: "Visita GitHub",
+                footer_status: "Stato", footer_policy: "Informativa sulla privacy", footer_contact: "Contattaci",
+                machine_trans_notice: "* Alcune lingue sono tradotte automaticamente. Le correzioni della community sono benvenute.",
+                typewriter_text: "Collega questa galassia con i tuoi contenuti."
             },
-            'ko-KR': { 
-                nav_contribution: "기여", nav_security: "보안", nav_projects: "프로젝트", nav_sponsor: "후원", nav_about: "소개", 
-                hero_subtitle: "<span>Linkest Foundation</span>에 오신 것을 환영합니다.", btn_join: "참여하기", btn_github: "GitHub 방문", 
-                footer_status: "상태", footer_policy: "개인정보 처리방침", footer_contact: "문의하기", 
-                machine_trans_notice: "* 일부 언어는 기계 번역으로 제공됩니다. 커뮤니티의 수정을 환영합니다.", 
-                typewriter_text: "당신의 콘텐츠로 이 은하계를 연결하세요." 
+            'ko-KR': {
+                nav_contribution: "기여", nav_security: "보안", nav_projects: "프로젝트", nav_sponsor: "후원", nav_about: "소개",
+                hero_subtitle: "<span>Linkest Foundation</span>에 오신 것을 환영합니다.", btn_join: "참여하기", btn_github: "GitHub 방문",
+                footer_status: "상태", footer_policy: "개인정보 처리방침", footer_contact: "문의하기",
+                machine_trans_notice: "* 일부 언어는 기계 번역으로 제공됩니다. 커뮤니티의 수정을 환영합니다.",
+                typewriter_text: "당신의 콘텐츠로 이 은하계를 연결하세요."
             },
-            'pl-PL': { 
-                nav_contribution: "Wkład", nav_security: "Bezpieczeństwo", nav_projects: "Projekty", nav_sponsor: "Sponsor", nav_about: "O nas", 
-                hero_subtitle: "Witamy w <span>Linkest Foundation</span>.", btn_join: "Dołącz", btn_github: "Odwiedź GitHub", 
-                footer_status: "Status", footer_policy: "Polityka prywatności", footer_contact: "Kontakt", 
-                machine_trans_notice: "* Niektóre języki są tłumaczone maszynowo. Poprawki społeczności są mile widziane.", 
-                typewriter_text: "Połącz tę galaktykę swoją treścią." 
+            'pl-PL': {
+                nav_contribution: "Wkład", nav_security: "Bezpieczeństwo", nav_projects: "Projekty", nav_sponsor: "Sponsor", nav_about: "O nas",
+                hero_subtitle: "Witamy w <span>Linkest Foundation</span>.", btn_join: "Dołącz", btn_github: "Odwiedź GitHub",
+                footer_status: "Status", footer_policy: "Polityka prywatności", footer_contact: "Kontakt",
+                machine_trans_notice: "* Niektóre języki są tłumaczone maszynowo. Poprawki społeczności są mile widziane.",
+                typewriter_text: "Połącz tę galaktykę swoją treścią."
             },
-            'ar-SA': { 
-                nav_contribution: "مساهمة", nav_security: "الأمن", nav_projects: "المشاريع", nav_sponsor: "الراعي", nav_about: "حول", 
-                hero_subtitle: "مرحبًا بك في <span>Linkest Foundation</span>.", btn_join: "انضم إلى", btn_github: "زيارة GitHub", 
-                footer_status: "الحالة", footer_policy: "سياسة الخصوصية", footer_contact: "اتصل بنا", 
-                machine_trans_notice: "* بعض اللغات مترجمة آلياً. نرحب بتصحيحات المجتمع.", 
-                typewriter_text: "اربط هذه المجرة بمحتواك." 
+            'ar-SA': {
+                nav_contribution: "مساهمة", nav_security: "الأمن", nav_projects: "المشاريع", nav_sponsor: "الراعي", nav_about: "حول",
+                hero_subtitle: "مرحبًا بك في <span>Linkest Foundation</span>.", btn_join: "انضم إلى", btn_github: "زيارة GitHub",
+                footer_status: "الحالة", footer_policy: "سياسة الخصوصية", footer_contact: "اتصل بنا",
+                machine_trans_notice: "* بعض اللغات مترجمة آلياً. نرحب بتصحيحات المجتمع.",
+                typewriter_text: "اربط هذه المجرة بمحتواك."
             }
         };
 
         let typewriterTimeout;
 
-        // Docs base URL. English has no locale prefix; other locales use /<lang>/<Page>.
+        // Docs base URL. Documentation is English-only: every locale links to the same
+        // English page under the docs root, with no locale prefix.
         const DOCS_BASE = "https://docs.linkest.org";
-        const DOCS_LOCALE = {
-            'en-US': '',
-            'zh-CN': 'zh-CN',
-            'zh-TW': 'zh-TW',
-            'ja-JP': 'ja-JP',
-            'ru-RU': 'ru-RU',
-            'de-DE': 'de-DE',
-            'fr-FR': 'fr-FR',
-            'es-ES': 'es-ES',
-            'pt-BR': 'pt-BR',
-            'it-IT': 'it-IT',
-            'ko-KR': 'ko-KR',
-            'pl-PL': 'pl-PL',
-            'ar-SA': 'ar-SA'
-        };
 
         function docsUrl(langCode, page) {
-            const seg = DOCS_LOCALE[langCode] || '';
-            return seg ? `${DOCS_BASE}/${seg}/${page}` : `${DOCS_BASE}/${page}`;
+            // langCode is kept in the signature for compatibility, but no longer used:
+            // future docs are published in English only.
+            return `${DOCS_BASE}/${page}`;
         }
 
         function updateDocLinks(langCode) {
@@ -437,7 +424,7 @@
             // the preference shared by the main site (linkest.org / www.linkest.org) is
             // read here on kernel.linkest.org, and vice versa.
             document.cookie = `linkest_lang=${langCode}; path=/; domain=.linkest.org; max-age=31536000; SameSite=Lax`;
-            
+
             const langConfig = languages.find(l => l.code === langCode) || languages[0];
             const dict = Object.assign({}, i18n['en-US'], i18n[langCode] || {});
 
@@ -462,14 +449,14 @@
             updateDocLinks(langCode);
             if (updateUrl) updateURL(langCode);
             renderMenu(langCode);
-            
+
             document.getElementById('lang-menu').classList.remove('show');
         }
 
         function runTypewriter(text) {
             const typewriterElement = document.getElementById('typewriter');
             const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            typewriterElement.textContent = ""; 
+            typewriterElement.textContent = "";
 
             if (prefersReducedMotion) {
                 typewriterElement.textContent = text;
@@ -494,18 +481,18 @@
             languages.forEach(lang => {
                 const a = document.createElement('a');
                 a.innerHTML = lang.name + (lang.isMachine ? '<span class="machine-ast">*</span>' : '');
-                
+
                 if (lang.code === currentLang) {
                     a.style.color = 'var(--brand-400)';
                     a.style.backgroundColor = 'rgba(59,130,246,.1)';
                 }
-                
+
                 a.addEventListener('click', (e) => {
                     e.preventDefault();
                     e.stopPropagation();
                     setLanguage(lang.code);
                 });
-                
+
                 menu.appendChild(a);
             });
         }
@@ -519,7 +506,7 @@
 
             const match = document.cookie.match(/(^| )linkest_lang=([^;]+)/);
             if (match) return match[2];
-            
+
             const browserLang = navigator.language || navigator.userLanguage;
             const matchedLang = languages.find(l => browserLang.startsWith(l.code.split('-')[0]));
             return matchedLang ? matchedLang.code : 'en-US';
@@ -528,7 +515,7 @@
         document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('year').textContent = new Date().getFullYear();
             const initialLang = initLanguage();
-            setLanguage(initialLang, false); 
+            setLanguage(initialLang, false);
         });
     </script>
 </body>
